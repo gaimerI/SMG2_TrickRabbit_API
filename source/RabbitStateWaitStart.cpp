@@ -7,6 +7,7 @@
 #include "Game/Util/StarPointerUtil.h"
 #include "Game/Util/TalkUtil.h"
 #include "RabbitUtility.h"
+#include "syati.h"
 
 
 namespace {

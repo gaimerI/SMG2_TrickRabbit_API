@@ -2,6 +2,7 @@
 #include "Game/Util/ActorMovementUtil.h"
 #include "Game/Util/LiveActorUtil.h"
 #include "Game/Util/MathUtil.h"
+#include "syati.h"
 
 namespace MR {
 void calcWallNormalHorizontal(TVec3f *pVec, const LiveActor *pActor) {

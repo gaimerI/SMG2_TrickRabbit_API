@@ -3,6 +3,7 @@
 #include "Game/Util/LiveActorUtil.h"
 #include "Game/Util/NerveUtil.h"
 #include "RabbitUtility.h"
+#include "syati.h"
 
 
 namespace {

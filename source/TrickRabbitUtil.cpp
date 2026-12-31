@@ -1,6 +1,7 @@
 #include "TrickRabbitUtil.h"
 #include "Game/Util/FootPrint.h"
 #include "Game/Util/LiveActorUtil.h"
+#include "syati.h"
 
 namespace TrickRabbitUtil {
 FootPrint *createRabbitFootPrint(LiveActor *pActor) {

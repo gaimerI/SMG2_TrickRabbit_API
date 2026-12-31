@@ -10,6 +10,7 @@
 #include "Game/Util/SoundUtil.h"
 #include "Game/Util/TalkUtil.h"
 #include "RabbitUtility.h"
+#include "syati.h"
 
 namespace {
 // static const f32 sGravityAccel = _;
